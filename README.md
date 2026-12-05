@@ -25,7 +25,7 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
 - 🚀 **Current Focus:** Delivering enterprise ERP / WMS (Manufacturing, BOM, Inventory, Procurement) by modernizing legacy Java EE into Spring Boot REST APIs.
 - 💡 **Key Achievements:** 5,000+ peak concurrent payment users with zero downtime; 3 banking microservices shipped to production; batch automation that cut manual ops by 60%; mentored 11 engineers.
 - 🏆 **Awards:** President's Award for Productivity & Quality Assurance (2024) · President's Award for Best System Development (2021).
-- 🤖 **AI Engineering:** 7 Anthropic certifications (Claude Code, MCP, Subagents, Agent Skills) + DataCamp AI Engineer for Developers Associate.
+- 🤖 **AI Engineering:** 8 Anthropic / Claude Academy courses (Claude Code, MCP, Subagents, Agent Skills, Evals) + DataCamp AI Engineer for Developers Associate.
 - 🌍 **Base:** Bangkok, Thailand · Languages: Burmese, English, Japanese.
 - 🔎 **Open to:** Senior backend / FinTech and AI-assisted engineering roles (remote, hybrid or relocation).
 
@@ -125,7 +125,7 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
       <a href="https://www.datacamp.com/certificate/AIEDA0011309436287"><img src="https://img.shields.io/badge/DataCamp-AI%20Engineer%20for%20Developers-03EF62?style=for-the-badge&logo=datacamp&logoColor=white" alt="DataCamp AI Engineer for Developers Associate" /></a>
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 Anthropic Academy (Skilljar) · 7 courses</h4>
+      <h4>🤖 Anthropic / Claude Academy · 8 courses</h4>
       <p>
         <a href="https://verify.skilljar.com/c/5wysaarxqp7s">Claude 101</a> ·
         <a href="https://verify.skilljar.com/c/fszbgt7pa8ji">Claude Platform 101</a> ·
@@ -133,7 +133,8 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
         <a href="https://verify.skilljar.com/c/oxnt5x2sdifo">Claude Code in Action</a> ·
         <a href="https://verify.skilljar.com/c/hfmda9sih4oc">MCP Introduction</a> ·
         <a href="https://verify.skilljar.com/c/m2iwesgjvaxa">Subagents Introduction</a> ·
-        <a href="https://verify.skilljar.com/c/uduetgesyxw6">Agent Skills Introduction</a>
+        <a href="https://verify.skilljar.com/c/uduetgesyxw6">Agent Skills Introduction</a> ·
+        <a href="https://academy.claude.com/verify/3554d8255f024ea8794df17dc5eb9b59">Introduction to Evals</a> (Nov 2026)
       </p>
     </td>
   </tr>
