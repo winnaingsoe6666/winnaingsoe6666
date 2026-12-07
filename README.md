@@ -5,29 +5,30 @@
 <!-- Title -->
 <h3 align="center">
     <samp>
-        &gt; Senior Backend &amp; FinTech Engineer | Java • Spring Boot • Microservices • AI-Augmented Systems
+        &gt; Senior Software Engineer | Backend • Full-Stack • Core Banking (Fineract) • AI-Assisted
     </samp>
 </h3>
 
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Senior+Backend+%26+FinTech+Engineer;Core+Banking+%7C+Mifos+Fineract+%7C+Enterprise+ERP;Java+%7C+Spring+Boot+%7C+Microservices;AI-Assisted+Engineering+with+Claude+Code+%26+MCP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Senior+Software+Engineer;Backend+%7C+Full-Stack+%7C+AI-Assisted;Apache+Fineract+Core+Banking;Java+%7C+Spring+Boot+%7C+Angular+%7C+React;Claude+Code+%7C+MCP+%7C+Subagents" alt="Typing SVG" />
 </p>
 
 [![divider](./assets/dividers/divider_cyber_cycle.svg)](https://github.com/winnaingsoe6666)
 
 ### 👨‍💻 About Me
 <p align="justify">
-A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend systems across open-source core banking (Mifos Fineract), stock exchange operations, payment gateways, and enterprise ERP/WMS. I pair Java, Spring Boot, PostgreSQL and Oracle with AI-agent tooling (Claude Code, MCP, SpecKit) to ship reliable, production-ready systems faster. Focus: double-entry ledger consistency, financial risk models (SIMM), and edge-case resilience.
+A <b>Senior Software Engineer</b> with <b>6+ years</b> building production backend and full-stack systems with Java, Spring Boot, PostgreSQL, MySQL and Oracle, with Angular and React frontends. I delivered <b>Apache Fineract / Mifos core banking platforms to production for 3 Myanmar microfinance institutions</b>, spent 5 years at DIR-ACE Technology (Daiwa Institute of Research Group) building stock-exchange systems for Japanese clients, and now build enterprise ERP. I work AI-first with Claude Code, MCP servers, subagents and spec-driven development, applying TDD and code review to keep AI-generated code correct and safe.
 </p>
 
 - 🚀 **Current Focus:** Delivering enterprise ERP / WMS (Manufacturing, BOM, Inventory, Procurement) by modernizing legacy Java EE into Spring Boot REST APIs.
-- 💡 **Key Achievements:** 5,000+ peak concurrent payment users with zero downtime; 3 banking microservices shipped to production; batch automation that cut manual ops by 60%; mentored 11 engineers.
+- 💡 **Key Achievements:** Fineract platforms in production for 3 microfinance institutions; zero-downtime blue-green deployments with automatic rollback; 5,000+ peak concurrent payment users with zero downtime; mentored 11 engineers.
 - 🏆 **Awards:** President's Award for Productivity & Quality Assurance (2024) · President's Award for Best System Development (2021).
 - 🤖 **AI Engineering:** 10 Anthropic / Claude Academy courses (Claude API, Claude Code, MCP, Subagents, Agent Skills, Evals) + DataCamp AI Engineer for Developers Associate.
 - 🌍 **Base:** Bangkok, Thailand · Languages: Burmese, English, Japanese.
-- 🔎 **Open to:** Senior backend / FinTech and AI-assisted engineering roles (remote, hybrid or relocation).
+- 🔎 **Open to:** Senior backend, full-stack, core banking (Fineract) and AI-assisted engineering roles (remote, hybrid or relocation).
+- 📄 **Resume:** [Download PDF](https://win-backend-developer.vercel.app/WinNaingSoe_Resume.pdf)
 
 [![divider](./assets/dividers/divider_cyber_cycle_mirrored.svg)](https://github.com/winnaingsoe6666)
 
@@ -59,10 +60,10 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
 <td valign="top">
 <h4>🏆 Previously @ MSIS</h4>
 <ul>
-<li>🏦 3 Mifos Fineract banking microservices in production</li>
-<li>🔌 15+ core endpoints: Loans, Deposits, GL</li>
+<li>🏦 Fineract platforms live for 3 microfinance institutions</li>
+<li>⏱️ Spring Batch: interest accrual, NPL, loan loss provisioning</li>
 <li>📒 Double-entry GL, strict ACID, zero ledger drift</li>
-<li>⏱️ Spring Batch cut manual ops by 60%</li>
+<li>🔁 Zero-downtime blue-green deploy with auto rollback</li>
 </ul>
 </td>
 </tr>
@@ -146,7 +147,7 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
       <p>Jun 2023 · Mutual recognition with Japan IPA · ID <code>MMFE23S00159</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🎓 B.E. Electronics</h4>
+      <h4>🎓 Bachelor of Engineering (Electronics)</h4>
       <p>Technological University, Kalay · 2012–2018</p>
     </td>
   </tr>
@@ -220,8 +221,8 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
 
 | Project | Role | Highlights |
 |---|---|---|
-| [Mifos Fineract — Core Banking](https://win-backend-developer.vercel.app/work/mifos-fineract) | Senior Full-Stack Engineer | Java, Spring Boot, Angular, PostgreSQL, Docker |
-| [Multi-Platform Scraping & Analytics](https://win-backend-developer.vercel.app/work/tiktok-scraping-platform) | Full-Stack / Systems Engineer | TikTok Shop & EchoTik pipeline, 3 services — React 19, NestJS 11, BullMQ, Spring Boot 3, Oracle 19c |
+| [Mifos Fineract — Core Banking](https://win-backend-developer.vercel.app/work/mifos-fineract) | Senior Software Engineer | 3 microfinance institutions — Java 17, Spring Boot, Spring Batch, Angular, Docker |
+| [Multi-Source Data Ingestion & Analytics](https://win-backend-developer.vercel.app/work/data-ingestion-platform) | Full-Stack / Systems Engineer | Personal R&D, 3 services — React 19, NestJS 11, BullMQ, Spring Boot 3, Oracle 19c |
 | [Stock Exchange Operations](https://win-backend-developer.vercel.app/work/stock-exchange) | Senior Software Engineer | Java, Spring Boot, SQL, Angular |
 | [JLPT National Registration](https://win-backend-developer.vercel.app/work/jlpt-registration) | Full Stack Developer | 5,000+ concurrent payment users, 2C2P, zero downtime |
 | [Evolvia — Personal AI OS](https://win-backend-developer.vercel.app/work/evolvia) | AI Systems Architect | Claude Code, MCP, subagents, Superpowers |
@@ -238,9 +239,9 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
 <ul>
   <li><b>Full-Stack / Backend Engineer @ Confidential Client (NDA)</b><br><i>(Jul 2026 - Present)</i><br>Enterprise ERP & WMS; legacy Java EE to Spring Boot REST + Oracle PL/SQL.</li>
   <br>
-  <li><b>Senior Full-Stack Engineer @ MSIS Company</b><br><i>(Feb 2025 - Jun 2026)</i><br>Launched 3 Mifos Fineract banking microservices; Spring Batch automation (-60% manual ops).</li>
+  <li><b>Senior Software Engineer @ Myanmar Software Integrated Solutions</b><br><i>(Feb 2025 - Jun 2026 · Remote)</i><br>Delivered Mifos/Fineract platforms to production for 3 microfinance institutions; Spring Batch financial processing; zero-downtime blue-green deployments.</li>
   <br>
-  <li><b>Senior Software Engineer @ DIR-ACE Technology</b><br><i>(Mar 2020 - Jan 2025)</i><br>Progressed Junior Programmer → Senior; led offshore FinTech & stock exchange projects for Japanese clients; mentored 11 engineers; JLPT registration backend (5,000+ users); SIMM risk calculations.</li>
+  <li><b>Senior Software Engineer @ DIR-ACE Technology</b><br><i>(Nov 2019 - Jan 2025)</i><br>Progressed Junior Programmer → Senior; led offshore stock-exchange projects for Japanese clients; mentored 11 engineers; JLPT registration backend (5,000+ users); SIMM margin calculations.</li>
 </ul>
 </td>
 
@@ -265,8 +266,8 @@ A <b>Senior Backend & FinTech Engineer</b> with <b>6+ years</b> building backend
 </a>
 <br><br>
 
-<a href="./WinNaingSoe_Global_Premium_Resume.md">
-  <img src="https://img.shields.io/badge/Resume-View%20CV-6DB33F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume link">
+<a href="https://win-backend-developer.vercel.app/WinNaingSoe_Resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-Download%20PDF-6DB33F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume download link">
 </a>
 
 </td>
